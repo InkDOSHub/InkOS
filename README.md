@@ -1,3 +1,5 @@
+> **Archived (2026-12-06).** InkOS is now the desktop of [InkSoC](https://github.com/InkDOSHub/InkSoC) (`src/desktop/`), served at https://inkdoshub.github.io/InkSoC/desktop/. This repository is kept read-only for history.
+
 # InkOS
 
 Sistema operacional web experimental em **Rust / WebAssembly** com interface desktop (**InkOS Desktop**), integrado aos aplicativos do **InkDOS Hub**.
